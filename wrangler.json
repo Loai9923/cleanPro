@@ -1,0 +1,8 @@
+{
+  "name": "cleanpro",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./dist/pro-clean-jordan/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
