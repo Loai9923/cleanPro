@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "brand": {
+    "name": "Pro Clean Jordan",
+    "tagline": "Professional cleaning with shining results"
+  },
+  "home": {
+    "heroTitle": "Choose Professionalism",
+    "heroSubtitle": "Complete cleaning services for homes and businesses across Jordan — quality, precision, and attention to detail.",
+    "ctaContact": "Contact Us",
+    "ctaAbout": "About Us",
+    "servicesTitle": "Our Services",
+    "servicesSubtitle": "Integrated cleaning solutions for residential and commercial spaces.",
+    "serviceHome": "House Cleaning",
+    "serviceOffice": "Company Cleaning",
+    "serviceSterilize": "Full Sterilization",
+    "serviceFloor": "Floor Polishing",
+    "resultsTitle": "Shining Results",
+    "resultsSubtitle": "A clear before-and-after difference — deep cleaning you can see.",
+    "before": "Before",
+    "after": "After",
+    "deepClean": "Deep Cleaning",
+    "trustTitle": "Healthy, Comfortable Spaces",
+    "trustBody": "We work with an organized approach that combines quality, precision, and detail to create healthier environments.",
+    "trustCta": "Learn More About Us"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Professionalism you can trust",
+    "p1": "Pro Clean Jordan is a company specialized in professional cleaning services across Jordan, aiming for the highest standards of cleanliness with tangible, shining results.",
+    "p2": "Our services include cleaning homes, companies, and offices, in addition to comprehensive sterilization.",
+    "p3": "We rely on an organized approach that combines quality, precision, and attention to detail to provide a healthy and comfortable environment for our clients.",
+    "p4": "We are a strong choice for anyone seeking integrated cleaning solutions that bring reliability and professionalism to residential and commercial spaces.",
+    "valuesTitle": "Our Values",
+    "valueQuality": "Quality",
+    "valueQualityDesc": "High standards in every space we serve.",
+    "valuePrecision": "Precision",
+    "valuePrecisionDesc": "Organized work with clear attention to detail.",
+    "valueHealth": "Healthy Spaces",
+    "valueHealthDesc": "Cleaning and sterilization that support comfort at home and work.",
+    "valueTrust": "Reliability",
+    "valueTrustDesc": "A trusted partner for homes and businesses in Jordan."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help — call, WhatsApp, or email us.",
+    "phone": "Phone / WhatsApp",
+    "email": "Email",
+    "social": "Social Media",
+    "formTitle": "Send a Message",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "emailField": "Your Email",
+    "emailPlaceholder": "name@example.com",
+    "message": "Message",
+    "messagePlaceholder": "How can we help you?",
+    "submit": "Send via Email",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email",
+    "formNote": "This will open your email app with the message ready to send.",
+    "placeholderNote": "Phone and email are placeholders and will be updated soon."
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "quickLinks": "Quick Links",
+    "follow": "Follow Us"
+  }
+}

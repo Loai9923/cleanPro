@@ -1,0 +1,69 @@
+<section class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <img src="assets/images/hero.jpg" alt="" />
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="container hero-content fade-up">
+    <p class="eyebrow">Pro Clean Jordan</p>
+    <h1>{{ 'home.heroTitle' | t }}</h1>
+    <p class="lede">{{ 'home.heroSubtitle' | t }}</p>
+    <div class="hero-actions">
+      <a routerLink="/contact" class="btn btn-primary">{{ 'home.ctaContact' | t }}</a>
+      <a routerLink="/about" class="btn btn-ghost">{{ 'home.ctaAbout' | t }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <app-section-heading
+      [title]="'home.servicesTitle' | t"
+      [subtitle]="'home.servicesSubtitle' | t"
+      align="center"
+    />
+
+    <div class="services-grid">
+      @for (service of services; track service.key) {
+        <article class="service-item fade-up">
+          <div class="service-icon" [attr.data-icon]="service.icon" aria-hidden="true"></div>
+          <h3>{{ service.key | t }}</h3>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted">
+  <div class="container results">
+    <app-section-heading
+      [title]="'home.resultsTitle' | t"
+      [subtitle]="'home.resultsSubtitle' | t"
+    />
+    <app-before-after
+      imageSrc="assets/images/collage.jpg"
+      imageAlt="Pro Clean Jordan before and after cleaning results"
+      [beforeLabel]="'home.before' | t"
+      [afterLabel]="'home.after' | t"
+      [caption]="'home.deepClean' | t"
+    />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container trust">
+    <div class="trust-copy fade-up">
+      <app-section-heading
+        [title]="'home.trustTitle' | t"
+        [subtitle]="'home.trustBody' | t"
+      />
+      <a routerLink="/about" class="btn btn-outline">{{ 'home.trustCta' | t }}</a>
+    </div>
+    <div class="trust-media fade-up">
+      <img
+        src="assets/images/hero.jpg"
+        alt="Pro Clean Jordan professional cleaning team"
+      />
+    </div>
+  </div>
+</section>

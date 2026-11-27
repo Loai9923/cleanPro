@@ -1,0 +1,49 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a routerLink="/" class="brand" (click)="closeMenu()" aria-label="Pro Clean Jordan">
+      <img
+        ngSrc="assets/images/logo.jpg"
+        width="160"
+        height="72"
+        alt="Pro Clean Jordan logo"
+        class="brand-logo"
+        priority
+      />
+    </a>
+
+    <nav class="nav" [class.open]="menuOpen()" [attr.aria-label]="'nav.menu' | t">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()">
+        {{ 'nav.home' | t }}
+      </a>
+      <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">
+        {{ 'nav.about' | t }}
+      </a>
+      <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+        {{ 'nav.contact' | t }}
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        type="button"
+        class="lang-toggle"
+        (click)="switchLang()"
+        [attr.aria-label]="language.lang() === 'ar' ? 'Switch to English' : 'التبديل إلى العربية'"
+      >
+        {{ language.lang() === 'ar' ? 'EN' : 'ع' }}
+      </button>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="menuOpen()"
+        [attr.aria-label]="menuOpen() ? ('nav.close' | t) : ('nav.menu' | t)"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>

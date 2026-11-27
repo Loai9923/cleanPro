@@ -1,0 +1,35 @@
+<figure class="before-after">
+  <div
+    #track
+    class="before-after__track"
+    (pointerdown)="startDrag($event)"
+    (pointermove)="onDrag($event)"
+    (pointerup)="endDrag()"
+    (pointercancel)="endDrag()"
+  >
+    <img [src]="imageSrc()" [alt]="imageAlt()" class="base" />
+    <div class="reveal" [style.width.%]="position()">
+      <img [src]="imageSrc()" [alt]="" aria-hidden="true" />
+    </div>
+
+    <span class="badge before">{{ beforeLabel() }}</span>
+    <span class="badge after">{{ afterLabel() }}</span>
+
+    <div
+      class="before-after__handle"
+      [style.inset-inline-start.%]="position()"
+      role="slider"
+      [attr.aria-valuemin]="5"
+      [attr.aria-valuemax]="95"
+      [attr.aria-valuenow]="position()"
+      [attr.aria-label]="beforeLabel() + ' / ' + afterLabel()"
+      tabindex="0"
+      (keydown)="onKeydown($event)"
+    >
+      <span class="grip"></span>
+    </div>
+  </div>
+  @if (caption()) {
+    <figcaption>{{ caption() }}</figcaption>
+  }
+</figure>

@@ -1,0 +1,41 @@
+<section class="page-hero">
+  <div class="container fade-up">
+    <app-section-heading
+      [title]="'about.title' | t"
+      [subtitle]="'about.subtitle' | t"
+    />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container about-layout">
+    <div class="about-copy fade-up">
+      <p>{{ 'about.p1' | t }}</p>
+      <p>{{ 'about.p2' | t }}</p>
+      <p>{{ 'about.p3' | t }}</p>
+      <p>{{ 'about.p4' | t }}</p>
+      <a routerLink="/contact" class="btn btn-primary">{{ 'home.ctaContact' | t }}</a>
+    </div>
+
+    <div class="about-media fade-up">
+      <img
+        src="assets/images/collage.jpg"
+        alt="Pro Clean Jordan team and cleaning results"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="section section-muted">
+  <div class="container">
+    <app-section-heading [title]="'about.valuesTitle' | t" align="center" />
+    <div class="values-grid">
+      @for (value of values; track value.title) {
+        <article class="value-card fade-up">
+          <h3>{{ value.title | t }}</h3>
+          <p>{{ value.desc | t }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>

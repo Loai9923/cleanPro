@@ -1,0 +1,106 @@
+<section class="page-hero">
+  <div class="container fade-up">
+    <app-section-heading
+      [title]="'contact.title' | t"
+      [subtitle]="'contact.subtitle' | t"
+    />
+    <p class="note">{{ 'contact.placeholderNote' | t }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="contact-info fade-up">
+      <article class="info-card">
+        <h3>{{ 'contact.phone' | t }}</h3>
+        <p class="value">{{ company.phoneDisplay }}</p>
+        <div class="actions">
+          <a class="btn btn-outline" [href]="tel">{{ 'contact.call' | t }}</a>
+          <a
+            class="btn btn-primary"
+            [href]="whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ 'contact.whatsapp' | t }}
+          </a>
+        </div>
+      </article>
+
+      <article class="info-card">
+        <h3>{{ 'contact.email' | t }}</h3>
+        <a class="value link" [href]="'mailto:' + company.email">{{ company.email }}</a>
+      </article>
+
+      <article class="info-card">
+        <h3>{{ 'contact.social' | t }}</h3>
+        <div class="social-row">
+          <a
+            class="social"
+            [href]="company.instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+          <a
+            class="social"
+            [href]="company.facebook"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Facebook
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <form class="contact-form fade-up" [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+      <h3>{{ 'contact.formTitle' | t }}</h3>
+      <p class="form-note">{{ 'contact.formNote' | t }}</p>
+
+      <label>
+        <span>{{ 'contact.name' | t }}</span>
+        <input
+          type="text"
+          formControlName="name"
+          [placeholder]="'contact.namePlaceholder' | t"
+          autocomplete="name"
+        />
+        @if (showError('name')) {
+          <small>{{ errorKey('name') | t }}</small>
+        }
+      </label>
+
+      <label>
+        <span>{{ 'contact.emailField' | t }}</span>
+        <input
+          type="email"
+          formControlName="email"
+          [placeholder]="'contact.emailPlaceholder' | t"
+          autocomplete="email"
+        />
+        @if (showError('email')) {
+          <small>{{ errorKey('email') | t }}</small>
+        }
+      </label>
+
+      <label>
+        <span>{{ 'contact.message' | t }}</span>
+        <textarea
+          rows="5"
+          formControlName="message"
+          [placeholder]="'contact.messagePlaceholder' | t"
+        ></textarea>
+        @if (showError('message')) {
+          <small>{{ errorKey('message') | t }}</small>
+        }
+      </label>
+
+      <button type="submit" class="btn btn-primary">{{ 'contact.submit' | t }}</button>
+      @if (submitted()) {
+        <p class="form-success" role="status">{{ 'contact.formNote' | t }}</p>
+      }
+    </form>
+  </div>
+</section>
