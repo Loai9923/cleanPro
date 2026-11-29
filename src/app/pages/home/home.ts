@@ -1,5 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import {
+  COMPANY,
+  telHref,
+  whatsappHref,
+} from '../../core/config/company.config';
 import { TranslatePipe } from '../../core/language/translate.pipe';
 import { BeforeAfter } from '../../shared/ui/before-after/before-after';
 import { SectionHeading } from '../../shared/ui/section-heading/section-heading';
@@ -11,10 +16,20 @@ import { SectionHeading } from '../../shared/ui/section-heading/section-heading'
   styleUrl: './home.scss',
 })
 export class HomePage {
+  protected readonly company = COMPANY;
+  protected readonly tel = telHref();
+  protected readonly whatsapp = whatsappHref();
+
   protected readonly services = [
-    { key: 'home.serviceHome', icon: 'home' },
-    { key: 'home.serviceOffice', icon: 'office' },
-    { key: 'home.serviceSterilize', icon: 'shield' },
-    { key: 'home.serviceFloor', icon: 'spark' },
+    {
+      key: 'home.serviceHome',
+      descKey: 'home.serviceHomeDesc',
+      icon: 'home',
+    },
+    {
+      key: 'home.serviceOffice',
+      descKey: 'home.serviceOfficeDesc',
+      icon: 'office',
+    },
   ] as const;
 }

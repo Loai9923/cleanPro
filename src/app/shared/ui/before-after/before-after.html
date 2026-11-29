@@ -7,9 +7,9 @@
     (pointerup)="endDrag()"
     (pointercancel)="endDrag()"
   >
-    <img [src]="imageSrc()" [alt]="imageAlt()" class="base" />
+    <img [src]="afterSrc()" [alt]="imageAlt()" class="base" />
     <div class="reveal" [style.width.%]="position()">
-      <img [src]="imageSrc()" [alt]="" aria-hidden="true" />
+      <img [src]="beforeSrc()" [alt]="" aria-hidden="true" />
     </div>
 
     <span class="badge before">{{ beforeLabel() }}</span>

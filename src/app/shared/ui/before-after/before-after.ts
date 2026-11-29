@@ -16,7 +16,8 @@ import {
 export class BeforeAfter {
   private readonly host = inject(ElementRef<HTMLElement>);
 
-  readonly imageSrc = input.required<string>();
+  readonly beforeSrc = input.required<string>();
+  readonly afterSrc = input.required<string>();
   readonly imageAlt = input('Before and after cleaning comparison');
   readonly beforeLabel = input('Before');
   readonly afterLabel = input('After');

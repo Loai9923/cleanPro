@@ -1,16 +1,21 @@
 <section class="hero">
-  <div class="hero-media" aria-hidden="true">
-    <img src="assets/images/hero.jpg" alt="" />
-    <div class="hero-overlay"></div>
+  <div class="hero-media">
+    <img
+      src="assets/images/hero.jpg"
+      alt="Pro Clean Jordan professional cleaning specialist"
+    />
+    <div class="hero-overlay" aria-hidden="true"></div>
   </div>
 
-  <div class="container hero-content fade-up">
-    <p class="eyebrow">Pro Clean Jordan</p>
-    <h1>{{ 'home.heroTitle' | t }}</h1>
-    <p class="lede">{{ 'home.heroSubtitle' | t }}</p>
-    <div class="hero-actions">
-      <a routerLink="/contact" class="btn btn-primary">{{ 'home.ctaContact' | t }}</a>
-      <a routerLink="/about" class="btn btn-ghost">{{ 'home.ctaAbout' | t }}</a>
+  <div class="hero-content fade-up">
+    <div class="container">
+      <p class="eyebrow">Pro Clean Jordan</p>
+      <h1>{{ 'home.heroTitle' | t }}</h1>
+      <p class="lede">{{ 'home.heroSubtitle' | t }}</p>
+      <div class="hero-actions">
+        <a routerLink="/contact" class="btn btn-primary">{{ 'home.ctaContact' | t }}</a>
+        <a routerLink="/about" class="btn btn-ghost">{{ 'home.ctaAbout' | t }}</a>
+      </div>
     </div>
   </div>
 </section>
@@ -27,9 +32,61 @@
       @for (service of services; track service.key) {
         <article class="service-item fade-up">
           <div class="service-icon" [attr.data-icon]="service.icon" aria-hidden="true"></div>
-          <h3>{{ service.key | t }}</h3>
+          <div class="service-copy">
+            <h3>{{ service.key | t }}</h3>
+            <p>{{ service.descKey | t }}</p>
+          </div>
         </article>
       }
+    </div>
+  </div>
+</section>
+
+<section class="section pricing-section">
+  <div class="container">
+    <app-section-heading
+      [title]="'home.pricingTitle' | t"
+      [subtitle]="'home.pricingSubtitle' | t"
+      align="center"
+    />
+
+    <p class="staff-badge fade-up">{{ 'home.staffNationality' | t }}</p>
+
+    <div class="pricing-grid">
+      <article class="price-card fade-up">
+        <p class="price-label">{{ 'home.serviceHome' | t }}</p>
+        <p class="price-value">
+          <span class="amount">{{ company.homeRate }}</span>
+          <span class="unit">{{ 'home.perHour' | t }}</span>
+        </p>
+        <p class="price-note">{{ 'home.homeRateNote' | t }}</p>
+      </article>
+
+      <article class="price-card office fade-up">
+        <p class="price-label">{{ 'home.serviceOffice' | t }}</p>
+        <p class="price-value callout">{{ 'home.officeRateNote' | t }}</p>
+        <a class="phone-link" [href]="tel">{{ company.phoneDisplay }}</a>
+        <p class="price-note">{{ 'home.socialDetails' | t }}</p>
+      </article>
+    </div>
+
+    <div class="hours-bar fade-up">
+      <div>
+        <p class="hours-label">{{ 'home.hoursTitle' | t }}</p>
+        <p class="hours-value">{{ 'home.hoursValue' | t }}</p>
+      </div>
+      <div class="hours-actions">
+        <a class="btn btn-primary" [href]="tel">{{ 'contact.call' | t }}</a>
+        <a
+          class="btn btn-outline"
+          [href]="whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ 'contact.whatsapp' | t }}
+        </a>
+        <a class="btn btn-outline" routerLink="/contact">{{ 'home.ctaContact' | t }}</a>
+      </div>
     </div>
   </div>
 </section>
@@ -41,8 +98,9 @@
       [subtitle]="'home.resultsSubtitle' | t"
     />
     <app-before-after
-      imageSrc="assets/images/collage.jpg"
-      imageAlt="Pro Clean Jordan before and after cleaning results"
+      beforeSrc="assets/images/kitchen-before.jpg"
+      afterSrc="assets/images/kitchen-after.jpg"
+      imageAlt="Pro Clean Jordan deep cleaning before and after"
       [beforeLabel]="'home.before' | t"
       [afterLabel]="'home.after' | t"
       [caption]="'home.deepClean' | t"
@@ -61,8 +119,8 @@
     </div>
     <div class="trust-media fade-up">
       <img
-        src="assets/images/hero.jpg"
-        alt="Pro Clean Jordan professional cleaning team"
+        src="assets/images/collage.jpg"
+        alt="Pro Clean Jordan professional cleaning services banner"
       />
     </div>
   </div>

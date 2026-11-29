@@ -1,9 +1,12 @@
 export const COMPANY = {
   name: 'Pro Clean Jordan',
-  phoneDisplay: '+962 X XXX XXXX',
-  /** Digits only for tel: and wa.me — replace when real number is ready */
-  phoneE164: '962000000000',
+  phoneDisplay: '0780991054',
+  /** Digits only for tel: and wa.me */
+  phoneE164: '962780991054',
   email: 'info@procleanjordan.com',
+  homeRate: '3.50',
+  currency: 'JD',
+  hours: '8:00 – 18:00',
   instagram: 'https://www.instagram.com/pro_clean9995',
   facebook: 'https://www.facebook.com/share/1RvCjc2a7Y/?mibextid=wwXIfr',
 } as const;
