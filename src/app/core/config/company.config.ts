@@ -3,8 +3,8 @@ export const COMPANY = {
   phoneDisplay: '0780991054',
   /** Digits only for tel: and wa.me */
   phoneE164: '962780991054',
-  email: 'info@procleanjordan.com',
-  homeRate: '3.50',
+  email: 'info@procleanjordan.com', // company inbox (Cloudflare Email Routing)
+  homeRate: '5',
   currency: 'JD',
   hours: '8:00 – 18:00',
   instagram: 'https://www.instagram.com/pro_clean9995',

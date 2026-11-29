@@ -1,8 +1,20 @@
 {
   "name": "cleanpro",
   "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist/pro-clean-jordan/browser",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "procleanjordan.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.procleanjordan.com",
+      "custom_domain": true
+    }
+  ]
 }
