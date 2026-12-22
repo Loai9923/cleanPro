@@ -8,7 +8,7 @@ export const COMPANY = {
   currency: 'JD',
   hours: '8:00 – 18:00',
   instagram: 'https://www.instagram.com/pro_clean9995',
-  facebook: 'https://www.facebook.com/share/1RvCjc2a7Y/?mibextid=wwXIfr',
+  facebook: 'https://www.facebook.com/profile.php?id=61597120527024',
 } as const;
 
 export function telHref(phoneE164: string = COMPANY.phoneE164): string {
